@@ -1,0 +1,4 @@
+[{"VehicleType": "Truck","id": 1,"year": 2012,"make": "GMC","model": "Sierra","mpg": 15,"is4Wd": true,"isCrewCab": true},
+		{"VehicleType": "Truck","id": 2,"year": 2004,"make": "Chevrolet","model": "Silverado","mpg": 13,"is4Wd": false,"isCrewCab": false},
+		{"VehicleType": "Car","id": 3,"year": 2023,"make": "Hyundai","model": "Santa Fe","mpg": 27,"hasEcoMode": true},
+		{"VehicleType": "Car","id": 4,"year": 2002,"make": "Toyota","model": "Corolla","mpg": 31,"hasEcoMode": false}]
